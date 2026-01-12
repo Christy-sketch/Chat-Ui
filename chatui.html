@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chat UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#e5e7eb;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+/* Chat Container */
+.chat-box{
+  width:360px;
+  height:520px;
+  background:white;
+  border-radius:15px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Header */
+.chat-header{
+  padding:15px;
+  background:#4f46e5;
+  color:white;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.chat-header img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+.chat-header h3{
+  font-size:16px;
+}
+
+/* Messages */
+.chat-body{
+  flex:1;
+  padding:15px;
+  overflow-y:auto;
+  background:#f9fafb;
+}
+
+/* Message bubbles */
+.message{
+  max-width:70%;
+  padding:10px 15px;
+  margin-bottom:10px;
+  border-radius:15px;
+  font-size:14px;
+}
+
+/* Left message */
+.left{
+  background:#e5e7eb;
+  align-self:flex-start;
+  border-bottom-left-radius:5px;
+}
+
+/* Right message */
+.right{
+  background:#4f46e5;
+  color:white;
+  align-self:flex-end;
+  border-bottom-right-radius:5px;
+}
+
+/* Input */
+.chat-input{
+  display:flex;
+  padding:10px;
+  border-top:1px solid #ddd;
+}
+
+.chat-input input{
+  flex:1;
+  padding:10px;
+  border-radius:20px;
+  border:1px solid #ccc;
+  outline:none;
+}
+
+.chat-input button{
+  margin-left:10px;
+  padding:10px 15px;
+  border:none;
+  border-radius:50%;
+  background:#4f46e5;
+  color:white;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-box">
+
+  <!-- Header -->
+  <div class="chat-header">
+    <img src="image.jpg" alt="user">
+    <h3>Alex</h3>
+  </div>
+
+  <!-- Chat Messages -->
+  <div class="chat-body">
+    <div class="message left">Hi 👋</div>
+    <div class="message right">Hello! 😊</div>
+    <div class="message left">How are you?</div>
+    <div class="message right">I'm good, what about you?</div>
+  </div>
+
+  <!-- Input -->
+  <div class="chat-input">
+    <input type="text" placeholder="Type a message...">
+    <button>➤</button>
+  </div>
+
+</div>
+
+</body>
+</html>
